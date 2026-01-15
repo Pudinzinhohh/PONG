@@ -1,9 +1,0 @@
-Olá, jovem, vim atualizar o teu comentário
-
-Como só tenho dois dias para fazer, resolvi fazer um pong versão retro, então não tem artes tão legais, a não ser que goste de estilo retro (gameboy)
-Desde então eu já adicionei uma música no jogo, que começa a tocar no começo e não para até terminar o jogo, mesmo com a troca de room, e gostei muito do jeito que eu tive a epifania de fazer isso kkkk
-Não consegui achar no primeiro comentário então acredito que ainda não tinha feito, adicionei um som da bola quicando tanto na raquete quanto nas bordas
-Também já adicionei o sistema de pontuação, que checa se algum player atingiu o limite de pontos e leva para uma tela de finalização que vai diz quem ganhou
-Adicionei um menu principal com 3 botões, um para levar para a partida, outro para entrar na tela de opções, onde o jogador pode trocar o modo de jogo (um jogador ou dois jogadores), ver os controles (tanto se estiver jogando sozinho quanto se for dois jogadores) e um para escolher o limite de pontos, fiz de até 4 pq acho que acima disso ficaria exagerado. E outro botão fecha o jogo, como um "sair"
-Na tela de opções também tem um botão que faz voltar ao menu principal ao invés de ir direto para o jogo
-Adicionei um título de PING PONG onde o O do "PONG" tá solto e fica quicando nas palavras do título, sinceramente, acho que se eu tivesse um pouco mais de experiência em sprites e pixel art ficaria MUITO irado kkkkk
